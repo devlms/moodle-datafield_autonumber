@@ -22,6 +22,7 @@ global $CFG;
 require_once($CFG->libdir . '/phpunit/classes/restore_date_testcase.php');
 require_once($CFG->dirroot . '/mod/data/lib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\data_field_autonumber::class)]
 /**
  * Backup and restore keep entry numbers and the counter.
  *

@@ -22,6 +22,9 @@ global $CFG;
 require_once($CFG->dirroot . '/mod/data/lib.php');
 require_once($CFG->libdir . '/csvlib.class.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\data_field_autonumber::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\datafield_autonumber\numberer::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\datafield_autonumber\observer::class)]
 /**
  * Tests for the entry number field.
  *
